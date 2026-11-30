@@ -1,3 +1,7 @@
+## v1.2.1
+
+-  component   status  ->  pinned ;  zstd   update  ->  v1.5.7 ;  protobuf   held  ->  v21.12 ;  mbedtls   update  ->  v3.6.7 ;  busybox   error  ->  1.36.1 ; 
+
 ## v1.1.1
 
 -  component   status  ->  pinned ;  lz4   update  ->  v1.11.0 ;  protobuf   held  ->  v21.12 ;  busybox   error  ->  1.36.1 ; 
