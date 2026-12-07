@@ -1,3 +1,7 @@
+## v1.2.2
+
+-  component   status  ->  pinned ;  xz   update  ->  v5.8.4 ;  protobuf   held  ->  v21.12 ;  mbedtls   update  ->  v3.6.7 ;  android-tools   update  ->  37.0.0p1 ;  sqlite   update  ->  3.54.1 ;  busybox   error  ->  1.36.1 ; 
+
 ## v1.2.1
 
 -  component   status  ->  pinned ;  zstd   update  ->  v1.5.7 ;  protobuf   held  ->  v21.12 ;  mbedtls   update  ->  v3.6.7 ;  busybox   error  ->  1.36.1 ; 
